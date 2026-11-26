@@ -1,6 +1,12 @@
 
 ------
 
+__v4.19.0 @ 2026-11-25__
+  
+  - Performance improvements for a smoother experience.
+  
+---
+
 __v4.18.0 @ 2026-11-08__
   
   - Improved compatibility between Timestamp Seek and Zoom gestures.
