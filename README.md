@@ -1,6 +1,12 @@
 
 ------
 
+__v4.20.0 @ 2026-12-04__
+  
+  - Web Source Creation View: Automatically extracts the URL from pasted text.
+  
+---
+
 __v4.19.0 @ 2026-11-25__
   
   - Performance improvements for a smoother experience.
