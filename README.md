@@ -1,6 +1,13 @@
 
 ------
 
+__v4.21.0 @ 2026-12-14__
+  
+  - Center the zoomed-in player after device rotation.
+  - Prevent player movement when not zoomed in.
+  
+---
+
 __v4.20.0 @ 2026-12-04__
   
   - Web Source Creation View: Automatically extracts the URL from pasted text.
