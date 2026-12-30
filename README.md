@@ -1,6 +1,12 @@
 
 ------
 
+__v4.22.0 @ 2026-12-30__
+  
+  - BUGFIX: Failed to share memo clips for referenced-only media.
+  
+---
+
 __v4.21.0 @ 2026-12-14__
   
   - Center the zoomed-in player after device rotation.
